@@ -151,13 +151,13 @@ Response shape with placeholder values — field names follow the API reference.
 | Field | Type | Description |
 |---|---|---|
 | `url` | string |  |
-| `name` | object |  |
+| `name` | null |  |
 | `text` | string |  |
 | `media` | string[] |  |
 | `tweet_id` | string |  |
 | `username` | string |  |
 | `verified` | boolean |  |
-| `created_at` | object |  |
+| `created_at` | null |  |
 | `like_count` | integer |  |
 | `view_count` | integer |  |
 | `reply_count` | integer |  |
@@ -273,7 +273,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `url` | string |  |
 | `name` | string |  |
 | `user_id` | string |  |
-| `location` | object |  |
+| `location` | null |  |
 | `username` | string |  |
 | `verified` | boolean |  |
 | `created_at` | string |  |
