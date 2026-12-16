@@ -15,8 +15,8 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [X Post Info API](#x-post-info-api) | `/v2/x/post/info` | 2 | X Post Info API |
-| [X Profile Info API](#x-profile-info-api) | `/v2/x/profile/info` | 2 | X Profile Info API |
+| [X Post Info API](#x-post-info-api) | `/v2/x/post/info` | 200 | X Post Info API |
+| [X Profile Info API](#x-profile-info-api) | `/v2/x/profile/info` | 200 | X Profile Info API |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 X Post Info API: fetch public tweet data (text, likes, retweets, views, media) from a status URL or tweet ID via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/x/post/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/x/post/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -167,7 +167,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 X Profile Info API: fetch public X/Twitter profile data (bio, followers, verification, avatars) from a username or URL via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/x/profile/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/x/profile/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -327,7 +327,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/x/post/info` **2**, `/v2/x/profile/info` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/x/post/info` **200**, `/v2/x/profile/info` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the X (Twitter) API return?
 
