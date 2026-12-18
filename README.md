@@ -8,15 +8,15 @@
 
 The **Piloterr X (Twitter) Scraper API** lets you extract public data from X (Twitter) as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **X Post Info API** — X Post Info API: fetch public tweet data (text, likes, retweets, views, media) from a status URL or tweet ID via browser rendering.
-- **X Profile Info API** — X Profile Info API: fetch public X/Twitter profile data (bio, followers, verification, avatars) from a username or URL via browser rendering.
+- **X Post Info API** — X (Twitter) post API: get public tweet data from a status URL or tweet ID, with text, likes, retweets, views, media and author handle.
+- **X Profile Info API** — X (Twitter) profile API: get public profile data from a username, @handle or profile URL, with bio, follower counts, verification status and avatar.
 
 Use it for brand monitoring, social listening, influencer research, ad intelligence or content analytics on public data.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [X Post Info API](#x-post-info-api) | `/v2/x/post/info` | 200 | X Post Info API |
-| [X Profile Info API](#x-profile-info-api) | `/v2/x/profile/info` | 200 | X Profile Info API |
+| [X Post Info API](#x-post-info-api) | `/v2/x/post/info` | 200 | X (Twitter) post API |
+| [X Profile Info API](#x-profile-info-api) | `/v2/x/profile/info` | 200 | X (Twitter) profile API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## X Post Info API
 
-X Post Info API: fetch public tweet data (text, likes, retweets, views, media) from a status URL or tweet ID via browser rendering.
+X (Twitter) post API: get public tweet data from a status URL or tweet ID, with text, likes, retweets, views, media and author handle.
 
 `GET | POST https://api.piloterr.com/v2/x/post/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -165,7 +165,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 ## X Profile Info API
 
-X Profile Info API: fetch public X/Twitter profile data (bio, followers, verification, avatars) from a username or URL via browser rendering.
+X (Twitter) profile API: get public profile data from a username, @handle or profile URL, with bio, follower counts, verification status and avatar.
 
 `GET | POST https://api.piloterr.com/v2/x/profile/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -314,6 +314,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — X (Twitter) plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
